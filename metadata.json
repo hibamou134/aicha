@@ -1,6 +1,6 @@
 {
-  "name": "Aicha Délices - Traiteur Événementiel Lyon",
-  "description": "Aicha Délices, traiteur événementiel de luxe à Lyon. Mariages, réceptions, anniversaires, gastronomie orientale et occidentale d'exception.",
+  "name": "Aicha Délices | Traiteur Événementiel à Lyon",
+  "description": "Aicha Délices, traiteur événementiel à Lyon, vous accompagne pour vos mariages, anniversaires et réceptions avec une cuisine orientale & occidentale raffinée. Demandez votre devis.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
