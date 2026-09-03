@@ -28,20 +28,133 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "FoodEstablishment",
-      "name": "Aicha Délices",
-      "alternateName": "Aicha Délices Lyon",
-      "description": "Aicha Délices, traiteur événementiel à Lyon, vous accompagne pour vos mariages, anniversaires et réceptions avec une cuisine orientale & occidentale raffinée. Demandez votre devis.",
-      "image": "https://kommodo.ai/i/IS1A5VdmNVwy3yQ0jjN7",
-      "servesCuisine": ["Cuisine orientale", "Cuisine occidentale", "Gastronomie marocaine", "Traiteur mariage"],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Lyon",
-        "addressRegion": "Auvergne-Rhône-Alpes",
-        "addressCountry": "FR"
-      },
-      "telephone": "+33749021353",
-      "priceRange": "$$$"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://aicha-delices.netlify.app/#website",
+          "url": "https://aicha-delices.netlify.app/",
+          "name": "Aicha Délices",
+          "description": "Aicha Délices is an event catering business in Lyon specializing in weddings, birthdays, receptions and private events, offering refined Oriental and Western cuisine.",
+          "inLanguage": "fr-FR"
+        },
+        {
+          "@type": ["LocalBusiness", "FoodEstablishment"],
+          "@id": "https://aicha-delices.netlify.app/#organization",
+          "name": "Aicha Délices",
+          "alternateName": ["Aicha Délices Lyon", "Traiteur Événementiel Aicha Délices Lyon"],
+          "url": "https://aicha-delices.netlify.app/",
+          "logo": "https://aicha-delices.netlify.app/favicon.svg",
+          "image": [
+            "https://kommodo.ai/i/IS1A5VdmNVwy3yQ0jjN7",
+            "https://aicha-delices.netlify.app/images/hero-luxury-banquet.jpg"
+          ],
+          "description": "Aicha Délices is an event catering business in Lyon specializing in weddings, birthdays, receptions and private events, offering refined Oriental and Western cuisine.",
+          "telephone": "+33 7 49 02 13 53",
+          "priceRange": "$$$",
+          "servesCuisine": [
+            "Cuisine orientale",
+            "Cuisine occidentale",
+            "Gastronomie marocaine",
+            "Cuisine française"
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Lyon",
+            "postalCode": "69000",
+            "addressRegion": "Auvergne-Rhône-Alpes",
+            "addressCountry": "FR"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 45.764043,
+            "longitude": 4.835659
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Lyon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Auvergne-Rhône-Alpes"
+            }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/traiteur_marocain_lyon/"
+          ],
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "bestRating": "5",
+            "worstRating": "1",
+            "ratingCount": "2350",
+            "reviewCount": "2350"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Prestations Traiteur Événementiel Lyon",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Event catering",
+                  "description": "Traiteur événementiel Lyon pour mariages, anniversaires et réceptions d'exception."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Wedding catering",
+                  "description": "Traiteur mariage Lyon haut de gamme avec banquets sur-mesure et art de la table."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Birthday catering",
+                  "description": "Traiteur anniversaire Lyon avec ateliers culinaires en direct et mignardises."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Reception catering",
+                  "description": "Traiteur réception Lyon pour événements privés, cocktails dînatoires et galas."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Private events",
+                  "description": "Prestation culinaire d'exception pour célébrations privées et familiales à Lyon."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Oriental cuisine",
+                  "description": "Cuisine orientale Lyon mettant en valeur les recettes traditionnelles marocaines séculaires."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Western cuisine",
+                  "description": "Cuisine occidentale Lyon et gastronomie contemporaine aux techniques de haute cuisine."
+                }
+              }
+            ]
+          },
+          "keywords": "traiteur événementiel Lyon, traiteur mariage Lyon, traiteur anniversaire Lyon, traiteur réception Lyon, cuisine orientale Lyon, cuisine occidentale Lyon, Aicha Délices Lyon"
+        }
+      ]
     }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
